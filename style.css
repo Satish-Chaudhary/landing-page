@@ -1,0 +1,274 @@
+@font-face {
+    font-family: 'monserat';
+    src: url('./fonts/Montserrat-Italic-VariableFont_wght.ttf')
+}
+
+@font-face {
+    font-family: 'aline';
+    src: url('./AlineRegular-AL792.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+:root {
+    --primary-font: 'aline';
+    --secondary-font: 'monserat';
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+.main {
+    width: 100%;
+    position: relative;
+}
+
+.first-navbar {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    font-family: var(--secondary-font);
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+
+}
+
+.first-navbar ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 40px;
+    text-transform: uppercase;
+}
+
+.first-navbar ul li {
+    position: relative;
+}
+
+.first-navbar ul a {
+    text-decoration: none;
+    color: #fff;
+
+    &:hover {
+        color: yellowgreen;
+    }
+}
+
+.first-navbar a::before {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    border-radius: 50px;
+    background-color: yellowgreen;
+    transition: all .5s ease-in-out;
+}
+
+a:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+.first-navbar ul li:nth-child(4) a {
+    border: 2px solid #fff;
+    padding: 10px 40px;
+}
+
+.hero-box {
+    height: calc(100vh - 100px);
+    width: 100%;
+    background-color: transparent;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero-box ul {
+    height: 300px;
+    width: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px 80px;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    font-family: var(--secondary-font);
+}
+
+.hero-box ul li {
+    transform: rotate(-90deg);
+    padding: 20px;
+    position: relative;
+
+}
+
+.hero-box ul a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 40px;
+
+    &:hover {
+        color: yellowgreen;
+    }
+}
+
+.hero-box ul a::before {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    border-radius: 50px;
+    background-color: yellowgreen;
+    transition: all .5s ease-in-out;
+}
+
+a:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+
+.hero-main-content {
+    height: 300px;
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    position: absolute;
+    left: 40%;
+
+}
+
+.hero-main-content h1 {
+    color: #fff;
+    font-size: 80px;
+    font-family: var(--primary-font);
+    text-transform: uppercase;
+}
+
+.hero-main-footer {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-direction: column;
+    font-family: var(--secondary-font);
+}
+
+.hero-small-bar {
+    background-color: #fff;
+    height: 5px;
+    width: 50%;
+    border-radius: 50px;
+}
+
+.hero-main-footer p {
+    color: #fff;
+    font-size: 22px;
+    text-transform: uppercase;
+}
+
+.hero-main-footer i {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 100;
+    transform: rotate(-45deg);
+}
+
+.hero-description {
+    height: 200px;
+    width: 400px;
+    position: absolute;
+    right: 80px;
+    bottom: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-description-long-bar {
+    background-color: #fff;
+    width: 10px;
+    border-radius: 50px;
+    height: 150px;
+
+}
+
+.hero-description p {
+    color: #fff;
+    font-size: 18px;
+    line-height: 1.5;
+    text-align: justify;
+    font-family: var(--secondary-font);
+
+}
+
+.threeD-video-box {
+    height: 450px;
+    width: 450px;
+    border-radius: 50%;
+    background-color: lightpink;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    scale: 1.5;
+}
+
+.glow-1,
+.glow-2,
+.glow-3,
+.glow-4 {
+    height: 450px;
+    width: 450px;
+    border-radius: 50%;
+    filter: blur(200px);
+    position: absolute;
+}
+
+.glow-1 {
+    background-color: yellowgreen;
+    left: -10%;
+    top: 30%;
+}
+
+.glow-2 {
+    background-color: yellowgreen;
+    right: -10%;
+    filter: blur(250px);
+    top: -10%;
+}
